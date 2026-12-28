@@ -1,0 +1,55 @@
+LICENÇA DE USO DO PLUGIN SAC FISCAL
+Versão 1.0, dezembro de 2026
+
+Copyright (c) 2026 Marco Polo Monteiro Viana ME (SAC Fiscal).
+Todos os direitos reservados.
+
+1. OBJETO
+Esta licença cobre os arquivos deste plugin ("Plugin"): manifesto, configuração
+de conexão, skills, documentação e ícone. O acesso ao servidor MCP, às APIs e
+aos dados da SAC Fiscal não faz parte desta licença e depende de assinatura e
+dos respectivos termos.
+
+2. O QUE É PERMITIDO
+A SAC Fiscal concede licença gratuita, não exclusiva, intransferível e
+revogável para:
+  a) instalar e usar o Plugin, inclusive em atividade comercial, para acessar
+     os serviços da SAC Fiscal;
+  b) copiar o Plugin para uso interno da sua organização;
+  c) adaptar as skills para uso interno, mantido este aviso.
+
+3. DISTRIBUIÇÃO EM DIRETÓRIOS
+A Anthropic e os operadores de diretórios nos quais a SAC Fiscal publicar o
+Plugin podem hospedar, reproduzir, analisar, exibir e distribuir o Plugin aos
+seus usuários.
+
+4. O QUE NÃO É PERMITIDO
+Sem autorização escrita da SAC Fiscal, não é permitido:
+  a) vender, sublicenciar ou redistribuir o Plugin, original ou modificado;
+  b) usar o conteúdo do Plugin para criar produto ou serviço concorrente;
+  c) remover avisos de autoria;
+  d) usar o nome, o logotipo ou o ícone da SAC Fiscal de modo a sugerir
+     parceria ou endosso.
+
+5. RESULTADOS FISCAIS
+Os resultados obtidos com o Plugin são apoio à análise e não constituem parecer
+fiscal, contábil ou jurídico. Eles devem ser conferidos por profissional
+habilitado antes do uso em documentos fiscais, apurações ou decisões.
+
+6. AUSÊNCIA DE GARANTIA
+O Plugin é fornecido "no estado em que se encontra", sem garantias expressas ou
+implícitas, na máxima extensão permitida pela lei.
+
+7. LIMITAÇÃO DE RESPONSABILIDADE
+Na máxima extensão permitida pela lei, a SAC Fiscal não responde por danos
+indiretos, lucros cessantes, multas ou autuações decorrentes do uso do Plugin.
+Esta cláusula não exclui responsabilidades que a lei não permita excluir.
+
+8. ENCERRAMENTO
+O descumprimento desta licença encerra as permissões concedidas. Nesse caso, o
+usuário deve deixar de usar o Plugin e apagar as cópias.
+
+9. LEI APLICÁVEL
+Esta licença é regida pelas leis da República Federativa do Brasil.
+
+Contato: sacfiscal@sacfiscal.com.br
