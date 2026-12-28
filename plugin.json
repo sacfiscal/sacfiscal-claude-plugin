@@ -1,0 +1,14 @@
+{
+  "name": "sacfiscal",
+  "displayName": "SAC Fiscal",
+  "version": "0.2.3",
+  "description": "Inteligência fiscal da SAC Fiscal no Claude: classificação tributária de IBS/CBS, cálculo de tributos, simuladores da Reforma Tributária e diagnóstico de rejeições de NF-e, NFC-e e CT-e.",
+  "author": {
+    "name": "SAC Fiscal",
+    "email": "sacfiscal@sacfiscal.com.br"
+  },
+  "homepage": "https://sacfiscal.com.br",
+  "repository": "https://github.com/sacfiscal/sacfiscal-claude-plugin",
+  "privacyPolicyUrl": "https://sacfiscal.com.br/politica-de-privacidade/",
+  "keywords": ["fiscal", "reforma-tributaria", "ibs", "cbs", "nfe", "icms", "ncm", "cclasstrib"]
+}

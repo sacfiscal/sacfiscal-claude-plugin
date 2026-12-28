@@ -1,0 +1,15 @@
+{
+  "name": "sacfiscal-marketplace",
+  "owner": {
+    "name": "SAC Fiscal",
+    "email": "sacfiscal@sacfiscal.com.br"
+  },
+  "description": "Plugins da SAC Fiscal para o Claude.",
+  "plugins": [
+    {
+      "name": "sacfiscal",
+      "source": "./",
+      "description": "Classificação de IBS/CBS, cálculo de tributos, simuladores da Reforma Tributária e diagnóstico de rejeições."
+    }
+  ]
+}
